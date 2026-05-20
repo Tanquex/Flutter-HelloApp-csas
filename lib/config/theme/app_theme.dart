@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+
+const colorList=<Color>[
+  Colors.teal,
+  Colors.blue,
+  Colors.red,
+  Colors.yellow
+];
+
+class AppTheme {
+  final int selectColor;
+  AppTheme({ this.selectColor= 0}):
+  assert(selectColor>=0, 'Selected color Must be greater than 0'),
+  assert(selectColor<colorList.length, 'Selected COlor must be less or equal to ${colorList.length}');
+
+  ThemeData getTheme() => ThemeData( 
+    // useMaterial3: true
+    colorSchemeSeed: colorList[selectColor],
+    appBarTheme: AppBarTheme(
+      centerTitle: true,
+    )
+
+  );
+}
