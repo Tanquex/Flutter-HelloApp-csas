@@ -1,4 +1,5 @@
 import 'package:go_router/go_router.dart';
+import 'package:hello_app/presentation/progress/progress_screen.dart';
 import 'package:hello_app/presentation/screens/buttons/buttons_screen.dart';
 import 'package:hello_app/presentation/screens/cards/cards_screen.dart';
 import 'package:hello_app/presentation/screens/home/home_screen.dart';
@@ -19,10 +20,19 @@ final appRouter=GoRouter(
       builder: (context, state) => const ButtonsScreen(),
       ),
 
-      GoRoute(
+    GoRoute(
       path: '/cards',
-      name: ButtonsScreen.name,
+      name: CardsScreen.name,
       builder: (context, state) => const CardsScreen(),
       ),
+
+      GoRoute(
+      path: '/progress',
+      name: ProgressScreen.name,
+      builder: (context, state) => const ProgressScreen(),
+      ),
+    
   ]
   );
+
+  // git commit -m "init: Proyecto Incial con la configuracion de GoRouter, temas y botones iniciales"
