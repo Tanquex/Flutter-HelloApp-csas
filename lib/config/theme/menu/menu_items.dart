@@ -36,8 +36,8 @@ const appMenuItems=<MenuItems>[
   MenuItems(
   title: 'Snackbars y Dialogos', 
   subtitle: 'Indicadores en pantalla', 
-  url: '/snackbars', 
-  icon: Icons.check_box_outline_blank_outlined),
+  url: '/snackbar', 
+  icon: Icons.info_outline_rounded),
 
   MenuItems(
   title: 'Animated conteiner', 
@@ -49,7 +49,7 @@ const appMenuItems=<MenuItems>[
   title: 'Introduccion a la aplicacion', 
   subtitle: 'Turorial Introductorio', 
   url: '/tutorial', 
-  icon: Icons.check_box_outline_blank_outlined),
+  icon: Icons.school_outlined),
 
   MenuItems(
   title: 'Cambiar tema ', 
@@ -60,7 +60,7 @@ const appMenuItems=<MenuItems>[
   MenuItems(
   title: 'Riverpod Counter ', 
   subtitle: 'Introduccion a riverpod ', 
-  url: '/counter-riverpod', 
+  url: '/counter-riverpood', 
   icon: Icons.add),
 
 ];
